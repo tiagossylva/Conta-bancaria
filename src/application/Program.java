@@ -9,19 +9,21 @@ public class Program {
 		Locale.setDefault(Locale.US);
 		Scanner sc = new Scanner(System.in);
 		
-		Conta conta = new Conta(); 
+		 
 
 		System.out.println("Digite o numero da conta: ");
-		conta.numeroConta = sc.nextInt();
+		int numeroConta = sc.nextInt();
 
 		sc.nextLine();
 
 		System.out.println("Titular da conta: ");
-		conta.nome = sc.nextLine();
+		String nome = sc.nextLine();
 
 		System.out.println("Digite o deposito inicial: ");
-		conta.saldo = sc.nextDouble();
-
+		double saldo = sc.nextDouble();
+		
+		Conta conta = new Conta(numeroConta, nome, saldo);
+		
 		System.out.println("Dados da conta: " + conta);
 
 		System.out.println("valor depositado: ");
