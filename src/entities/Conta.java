@@ -1,9 +1,9 @@
 package entities;
 
 public class Conta {
-		public int numeroConta;
-		public String nome;
-		public double saldo;
+		private int numeroConta;
+		private String nome;
+		private double saldo;
 		
 		public Conta() {
 			
@@ -20,6 +20,26 @@ public class Conta {
 			this.nome = nome;		
 		}
 		
+
+		public int getNumeroConta() {
+			return numeroConta;
+		}
+
+		public void setNumeroConta(int numeroConta) {
+			this.numeroConta = numeroConta;
+		}
+
+		public String getNome() {
+			return nome;
+		}
+
+		public void setNome(String nome) {
+			this.nome = nome;
+		}
+
+		public double getSaldo() {
+			return saldo;
+		}
 
 		public double depositar(double deposito) {
 			
