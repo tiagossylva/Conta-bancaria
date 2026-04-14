@@ -1,5 +1,5 @@
 package entities;
-
+public static final TAXA = 5.0;
 public class Conta {
 		private int numeroConta;
 		private String nome;
@@ -48,7 +48,7 @@ public class Conta {
 		}
 
 		public void sacar(double saque) {
-			this.saldo -= saque;
+			this.saldo -= saque + TAXA;
 		}
 
 		public String toString() {
