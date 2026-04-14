@@ -1,5 +1,5 @@
 package entities;
-public static final TAXA = 5.0;
+public static final double TAXA = 5.0;
 public class Conta {
 		private int numeroConta;
 		private String nome;
